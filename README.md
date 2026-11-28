@@ -55,7 +55,7 @@ A cross-platform file manager for Android, iOS, and web, built with Expo and Rea
 ## Installation
 
 ```bash
-git clone https://github.com/nezifalomi1/file-manager-allinone.git
+git clone https://github.com/nezifaloromi1/file-manager-allinone.git
 cd file-manager-allinone
 bun install
 ```
